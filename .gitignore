@@ -1,0 +1,19 @@
+# 絶対にコミットしないもの
+.env
+*.pem
+*.key
+*.crt
+
+# バックアップファイル
+backups/
+
+# Let's Encrypt証明書（本番）
+certbot/
+
+# ログ
+*.log
+
+# エディタ
+.DS_Store
+.vscode/
+*.swp
